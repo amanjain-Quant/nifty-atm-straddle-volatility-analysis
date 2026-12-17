@@ -7,4 +7,4 @@ Sample standard deviation	0.077	Historical dispersion of ratio
 Median ratio	0.737	Middle observed value					
 Interquartile range	0.698 – 0.764	Middle 50% of observations					
 Mean ± 1 SD	0.658-0.811	One-SD descriptive band					
-							
+![Nifty Straddle Analysis](Nifty_Straddle_Analysis.png)							
