@@ -20,4 +20,4 @@ Point-in-time statistical backtest evaluating Nifty ATM straddle pricing relativ
 ## 3. Risk Caveats
 * Floating-ATM EOD pricing omits intraday path risk, fixed-strike intrinsic drift, and 4-leg slippage; live execution requires OTM wings (Iron Fly) and a 35% intraday stop-loss.
 				
-![Nifty Straddle Analysis](Nifty_Straddle_Analysis.png)							
+						
